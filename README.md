@@ -37,8 +37,9 @@ Three more commands are for when you want something from cubicle. Type:
   drill and any replies from your team lead. cubicle works out the skill
   levels separately, from Claude conversation data your company's admin
   chooses to provide, such as a data export. The plugin and connector don't
-  score you or read your chats. Your company's cubicle admins and editors can
-  see your levels too.
+  score you or read your chats. The levels are produced by AI (Claude), so they
+  can be wrong. They're training aids. Your company's cubicle admins and editors
+  can see your levels too.
 - `/cubicle:drill`: your next drill, with a link to start it in cubicle.
 - `/cubicle:ask-lead`: a short question or request to your team lead.
   Claude shows you the exact text first and sends it only after you say yes.
@@ -72,8 +73,11 @@ draft before Claude shows it to your team.
   up your tips and sometimes when it gets or shows a tip or playbook. The code
   only sets the language of the card's labels and buttons, and cubicle doesn't
   store it. It's separate from the language you choose in cubicle's settings. If
-  your company has a privacy notice in cubicle, nothing about your tips,
-  playbooks, ratings or messages is recorded before you confirm it.
+  your company has a privacy notice in cubicle, your plugin version, last
+  active time, tips, playbooks, ratings and messages aren't recorded before you
+  confirm it. Your sign-in, the log of tool calls (which doesn't name you) and
+  the hourly count are. If your company has no notice, records start when you
+  connect.
 - **Never sends:** your prompts, files or chat text. Nothing you type goes
   to cubicle, except an ask-lead message you've seen and approved first.
 
@@ -93,12 +97,17 @@ missing details, and one about using a smaller model for routine tasks. This
 plugin shows only the first. They hold nothing about you, and your admin can
 change them or turn them off in cubicle.
 
+If your admin pauses cubicle for you, Claude stops offering tips and playbooks,
+but each lookup still records your plugin version and when you were last
+active.
+
 cubicle also counts how many calls you make each hour, to prevent overuse,
 and deletes the count within a few days. A failed sign-in is logged like a
 tool call.
 
-Every record but those is filed under your company and your entry on its
-people list. cubicle keeps these records while your company uses cubicle and
+The tool-call log, the sign-in record and the hourly count are kept as
+described above. Every other record in the table is filed under your company
+and your entry on its people list. cubicle keeps these records while your company uses cubicle and
 deletes them when your company's account is deleted, or when your company asks
 us to. To have yours deleted, ask your company's privacy contact, listed in its
 privacy notice. If you email privacy@cubicleapp.com instead, we'll pass your
