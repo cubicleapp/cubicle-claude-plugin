@@ -44,9 +44,11 @@ Three more commands are for when you want something from cubicle. Type:
   Claude shows you the exact text first and sends it only after you say yes.
   Your company's other cubicle admins and editors can read it too.
 
-There are no hooks or agents. The connector returns data only:
-everything this plugin does is in the skill text, which you can read in
-`skills/`. The one tool that sends your words, the ask-lead one, also says
+There are no hooks or agents. What this plugin tells Claude to do is in the
+skill text, which you can read in `skills/`. The connector supplies your
+tips, your progress and your team's playbooks. A playbook is a set of steps
+your team wrote: Claude gets one, and uses it for your task, only if you say
+yes or ask for it. The one tool that sends your words, the ask-lead one, also says
 in its own description to send only text you asked to send and approved.
 
 ## Your tips and playbooks stay current
@@ -55,12 +57,21 @@ Your team's tips and playbooks live in cubicle, not in this plugin. When your
 team adds or changes one in cubicle, Claude sees it the next time a skill
 applies. You don't need to reinstall anything.
 
+Some tips and playbooks may be drafted from a Claude data export that your
+company's admin uploads to cubicle. That happens in cubicle, not in this
+plugin. Someone at your company who can edit tips or playbooks approves a
+draft before Claude shows it to your team.
+
 ## What it reads and sends
 
 - **Reads:** your tips, your team's playbooks, whether your admin has
   paused cubicle in Claude for you, and, when you ask
   about your progress or your next drill, your own progress.
-- **Sends:** only what's in the table below, and cubicle records it. If
+- **Sends:** what's in the table below, which cubicle records. Also a code for
+  the language you're writing to Claude in (such as `en` or `es`), when it looks
+  up your tips and sometimes when it gets or shows a tip or playbook. The code
+  only sets the language of the card's labels and buttons, and cubicle doesn't
+  store it. It's separate from the language you choose in cubicle's settings. If
   your company has a privacy notice in cubicle, nothing about your tips,
   playbooks, ratings or messages is recorded before you confirm it.
 - **Never sends:** your prompts, files or chat text. Nothing you type goes
