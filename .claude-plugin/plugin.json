@@ -1,0 +1,22 @@
+{
+  "name": "cubicle",
+  "displayName": "cubicle",
+  "version": "1.3.0",
+  "description": "Your team's cubicle tips and playbooks while you work in Claude, through seven skills, one per kind of work: documents, messages, decks, analysis, research, plans and code. Plus three for when you ask: your progress, your next drill, and a question to your team lead.",
+  "author": {
+    "name": "cubicle",
+    "url": "https://cubicleapp.com"
+  },
+  "homepage": "https://cubicleapp.com",
+  "icon": "./icon.png",
+  "documentationUrl": "https://cubicleapp.com/docs/claude-plugin",
+  "supportUrl": "https://cubicleapp.com/support",
+  "privacyPolicyUrl": "https://cubicleapp.com/privacy",
+  "termsOfServiceUrl": "https://cubicleapp.com/terms",
+  "license": "MIT",
+  "keywords": [
+    "tips",
+    "playbooks",
+    "team"
+  ]
+}

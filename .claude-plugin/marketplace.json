@@ -1,0 +1,15 @@
+{
+  "name": "cubicle-claude-plugin",
+  "owner": {
+    "name": "cubicle",
+    "url": "https://cubicleapp.com"
+  },
+  "description": "cubicle's plugin for Claude: your team's tips and playbooks while you work.",
+  "plugins": [
+    {
+      "name": "cubicle",
+      "source": "./",
+      "description": "Your team's cubicle tips and playbooks while you work in Claude, through seven skills, one per kind of work: documents, messages, decks, analysis, research, plans and code. Plus three for when you ask: your progress, your next drill, and a question to your team lead."
+    }
+  ]
+}

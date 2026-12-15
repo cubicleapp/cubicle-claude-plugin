@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cubicle": {
+      "type": "http",
+      "url": "https://connector.app.cubicleapp.com/mcp/plugin"
+    }
+  }
+}
