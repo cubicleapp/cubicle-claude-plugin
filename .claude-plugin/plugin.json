@@ -8,7 +8,7 @@
     "url": "https://cubicleapp.com"
   },
   "homepage": "https://cubicleapp.com",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://cubicleapp.com/docs/claude-plugin",
   "supportUrl": "https://cubicleapp.com/support",
   "privacyPolicyUrl": "https://cubicleapp.com/privacy",
