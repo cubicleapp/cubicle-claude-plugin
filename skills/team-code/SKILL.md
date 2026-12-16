@@ -22,7 +22,7 @@ work, such as a two-line email, isn't a quick question.
    language code (`en`, `es`, ...). If `limits.paused` is true or
    `limits.snoozed_until` is set, offer no playbook, show no tip and go to
    step 6.
-   Pass `plugin_version: "1.3.0"` in every `get_my_guidance` call.
+   Pass `plugin_version: "1.4.0"` in every `get_my_guidance` call.
 2. Call the cubicle `list_my_playbooks` tool. If one playbook's `use_when`
    clearly matches this task, don't fetch it yet. Offer it in one line,
    before doing the task, then wait for the answer:

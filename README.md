@@ -33,17 +33,17 @@ requests to your team lead still work.
 
 Three more commands are for when you want something from cubicle. Type:
 
-- `/cubicle:progress`: your skill levels, team goal, assigned training, next
-  drill and any replies from your team lead. cubicle works out the skill
-  levels separately, from Claude conversation data your company's admin
-  chooses to provide, such as a data export. The plugin and connector don't
-  score you or read your chats. The levels are produced by AI (Claude), so they
-  can be wrong. They're training aids. Your company's cubicle admins and editors
-  can see your levels too.
+- `/cubicle:progress`: your assigned training and due dates, your next drill,
+  your team's goal and any replies from your team lead. It shows no score,
+  level or ranking of you or anyone else.
 - `/cubicle:drill`: your next drill, with a link to start it in cubicle.
 - `/cubicle:ask-lead`: a short question or request to your team lead.
   Claude shows you the exact text first and sends it only after you say yes.
   Your company's other cubicle admins and editors can read it too.
+
+The plugin and connector don't score you or read your chats. This page covers
+only them. cubicle's web app is separate: what it does with your company's data
+is in the [privacy policy](https://cubicleapp.com/privacy).
 
 There are no hooks or agents. What this plugin tells Claude to do is in the
 skill text, which you can read in `skills/`. The connector supplies your
@@ -134,9 +134,9 @@ In Claude Code, install it from cubicle's marketplace:
 /plugin install cubicle --marketplace cubicleapp/cubicle-claude-plugin
 ```
 
-In Claude (chat and Cowork), your company's Claude admin uploads `cubicle-1.3.0.zip` as an organization
+In Claude (chat and Cowork), your company's Claude admin uploads `cubicle-1.4.0.zip` as an organization
 plugin. If your company already uploaded `cubicle-1.0.0.zip`, remove it first
-and then upload 1.3.0: Claude keeps the connector address from a plugin's
+and then upload 1.4.0: Claude keeps the connector address from a plugin's
 first upload, and 1.1.0 and later connect at a new one. If your company used an
 earlier cubicle plugin (built just for your company), remove that too: two
 cubicle plugins at once would both show tips.
